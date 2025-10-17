@@ -7,7 +7,7 @@
     Patches weapons added by Research Reinvented: Stepping Stones to be compatible with Combat Extended.
   </description>
 
-  <packageId>dev.sysrqmagician.rrss-ce-compat</packageId>
+  <packageId>dev.sysrqmagician.rrsscecompat</packageId>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
