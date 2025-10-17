@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>handle</label>
+          <capacities>
+            <li>Poke</li>
+          </capacities>
+          <power>9</power>
+          <chanceFactor>0.33</chanceFactor>
+          <cooldownTime>2</cooldownTime>
+          <armorPenetrationBlunt>1</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>head</label>
+          <labelUsedInLogging>false</labelUsedInLogging>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>10</power>
+          <cooldownTime>2</cooldownTime>
+          <armorPenetrationBlunt>2</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+          <extraMeleeDamages>
+            <li>
+              <def>Flame</def>
+              <amount>2</amount>
+              <chance>0.25</chance>
+            </li>
+          </extraMeleeDamages>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]/statBases</xpath>
+    <value>
+      <Bulk>3</Bulk>
+      <MeleeCounterParryBonus>0.15</MeleeCounterParryBonus>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.33</MeleeCritChance>
+        <MeleeParryChance>0.15</MeleeParryChance>
+        <MeleeDodgeChance>0.2</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RR_Weapon_Torch"]/weaponTags</xpath>
+    <value>
+      <li>CE_Sidearm_Tribal</li>
+      <li>CE_OneHandedWeapon</li>
+    </value>
+  </Operation>
+</Patch>

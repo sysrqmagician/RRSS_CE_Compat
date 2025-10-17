@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Compatibility Patch - RR:SS, CE</name>
+  <author>sysrqmagician</author>  
+  <url>https://github.com/sysrqmagician/rrss_ce_compat</url>
+  <description>
+    Patches weapons added by Research Reinvented: Stepping Stones to be compatible with Combat Extended.
+  </description>
+
+  <packageId>dev.sysrqmagician.rrss-ce-compat</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+
+  <modDependencies>
+    <li>
+      <packageId>ceteam.combatextended</packageId>
+      <displayName>Combat Extended</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2890901044</steamWorkshopUrl>
+    </li> 
+    <li>
+      <packageId>petetimessix.researchreinvented.steppingstones</packageId>
+      <displayName>Research Reinvented: Stepping Stones</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2868389782</steamWorkshopUrl>
+  </li> 
+  </modDependencies>
+
+  <loadAfter>
+    <li>petetimessix.researchreinvented.steppingstones</li>
+    <li>ceteam.combatextended</li>
+  </loadAfter>
+</ModMetaData>
